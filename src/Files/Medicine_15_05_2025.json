@@ -4949,7 +4949,7 @@
     ],
     "book": ["Base_2025_medicine"],
     "topic": ["Base_2025_medicine"],
-    "correctAnswers": ["Chlorid sodný, dusičinat draselý", "fosfátový pufr 24"],
+    "correctAnswers": ["Chlorid sodný, dusičinat draselý", "NaCl 0,9%", "NaCl 0,9% a kyselina boritá"],
     "description": [
       "Zotonizaci očních kapek v lékárně provádíme buď chloridem sodným nebo dusičnanem draselným. Fosfátovým pufrem upravujeme pH ."
     ],
@@ -5867,8 +5867,7 @@
     "topic": ["Base_2025_medicine"],
     "correctAnswers": [
       "chrání se ve zásobní formě feritinu v intestinálních buňkách",
-      "Fe 3",
-      "absorbováno ve ferri formě jako Fe2+"
+      "Fe 3"
     ],
     "description": [""],
     "img": [""]
